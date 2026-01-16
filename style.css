@@ -1,0 +1,27 @@
+body {
+  background-color: #141414;
+  color: white;
+}
+
+.nav-link {
+  color: #e5e5e5;
+  font-size: 0.9rem;
+}
+
+.nav-link:hover {
+  color: white;
+}
+
+.profile-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.filter-btn {
+  border: 1px solid #aaa;
+  background: transparent;
+  color: white;
+  font-size: 0.9rem;
+}
